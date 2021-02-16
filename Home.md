@@ -1,13 +1,11 @@
-Welcome to the 2020-2021-LTAW-Practicas wiki!
+# Portada
 
-[Práctica 0]
+# Índice de contenidos
 
-[Práctica 1]
+# Mi Currículum vitae
 
-[Práctica 2]
+# Mi equipo de trabajo
 
-[Práctica 3]
+# Enlaces 
 
-[Práctica 4]
-
-[Práctica 5]
+# Licencia
