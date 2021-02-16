@@ -43,7 +43,9 @@ Uso un ordenador portátil para trabajar, concretamente es el modelo *Lenovo Z50
 
 · Conexiones: WiFi Bluetooth 
 
-## Enlaces 
+## Enlaces
+
+[Enlace a especificaciones del ordenador](https://movilesportatiles.com/es/lenovo-z50-70-20354-intel-i5-4200u-8-gb-500-gb-nvidia-geforce-gt-820m-15-6.html)
 
 ## Licencia
 
