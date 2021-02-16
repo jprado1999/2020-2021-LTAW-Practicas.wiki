@@ -20,3 +20,5 @@ Esta es la página principal de mi wiki, donde subiré todos los enlaces a la pr
 ## Enlaces 
 
 ## Licencia
+
+![](https://github.com/jprado1999/2020-2021-LTAW-Practicas/blob/main/P0/wiki/attribution-share-alike-creative-commons-license.png?raw=true)
