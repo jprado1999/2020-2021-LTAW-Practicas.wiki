@@ -1,6 +1,6 @@
 # Página principal
 
-· [Home](https://github.com/jprado1999/2020-2021-LTAW-Practicas/wiki)
+· [**HOME**](https://github.com/jprado1999/2020-2021-LTAW-Practicas/wiki)
 
 ## Documentación
 
