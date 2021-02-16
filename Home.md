@@ -17,6 +17,32 @@ Esta es la página principal de mi wiki, donde subiré todos los enlaces a la pr
 
 ## Mi equipo de trabajo
 
+Uso un ordenador portátil para trabajar, concretamente es el modelo *Lenovo Z50-70 20354*, tiene ya unos años y no es el ordenador más rápido desde luego, pero para su uso en la universidad cumple. Sus especificaciones son las siguientes: 
+
+· Marca: Lenovo
+
+· Modelo: Z50-70 20354
+
+· Procesador: Intel i5-4200U
+
+· Velocidad de cada núcleo: 1.60 GHz
+
+· Memoria RAM: 8 GB
+
+· HDD: 500 GB
+
+· Tarjeta gráfica: Nvidia GeForce GT 820M (Permite jugar a Fallout 3 con todo al máximo xD)
+
+· Tamaño de la pantalla: 15.6'
+
+· Número de puertos USB: 3
+
+· Puertos USB 3.0: Sí (1)
+
+· Otros puertos: DVD Lector SD VGA RJ45
+
+· Conexiones: WiFi Bluetooth 
+
 ## Enlaces 
 
 ## Licencia
