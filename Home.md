@@ -1,3 +1,7 @@
 Welcome to the 2020-2021-LTAW-Practicas wiki!
 
-# Hola, esto es una prueba
+[Práctica 0]
+[Práctica 0]
+[Práctica 0]
+[Práctica 0]
+[Práctica 0]
