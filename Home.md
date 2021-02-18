@@ -1,6 +1,6 @@
-# Portada
+# Página principal de la wiki
 
-Esta es la página principal de mi wiki, donde subiré todos los enlaces a la prácticas que vaya realizando en la asignatura de LTAW
+Aquí subiré todos los enlaces a la prácticas que vaya realizando en la asignatura de LTAW
 
 ## Índice de contenidos
 
@@ -30,11 +30,11 @@ Anteriormente estudié bachillerato de ciencias de la tecnología en el IES LIBE
 
 ### Habilidades técnicas
 
-> Sé programar en lenguajes como swift, python y javascript, también tengo nociones básicas de Matlab. Manejo programas como xilinx y simuladores acústicos
+> Sé programar en lenguajes como swift, python y javascript, también tengo nociones básicas de Matlab. Manejo programas como xilinx y Cadna A
 
 ### Habilidades personales
 
-> Entiendo un poco de cine y se me dá bien solucionar problemas en ordenadores y componentes. Entiendo y estoy al día de la industria de los videojuegos y los servicios de streaming y video bajo demanda.  
+> Entiendo de cine y se me dá bien solucionar problemas en ordenadores y componentes. Entiendo y estoy al día de la industria de los videojuegos y los servicios de streaming y video bajo demanda.  
 
 ### Experiencia laboral
 
