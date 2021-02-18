@@ -15,6 +15,31 @@ Esta es la página principal de mi wiki, donde subiré todos los enlaces a la pr
 
 ## Mi Currículum vitae
 
+### Estudios
+
+Soy un estudiante del grado Ingeniería de Sistemas Audiovisuales y Multimedia de cuarto curso.  
+Anteriormente estudié bachillerato de ciencias de la tecnología en el IES LIBERTAD.  
+
+### Idiomas 
+
+1. **Español** - Es mi lengua materna y lo manejo con total soltura
+
+2. **Inglés** - Es mi segunda lengua y actualmente estoy obteniendo el certificado TOEIC (actualizar)
+
+3. **Francés** - Entiendo la lengua y puedo leer y comprender textos en ella, pero solo me puedo defender hablándola 
+
+### Habilidades técnicas
+
+> Sé programar en lenguajes como swift, python y javascript, también tengo nociones básicas de Matlab. Manejo programas como xilinx y simuladores acústicos
+
+### Habilidades personales
+
+> Entiendo un poco de cine y se me dá bien solucionar problemas en ordenadores y componentes. Entiendo y estoy al día de la industria de los videojuegos y los servicios de streaming y video bajo demanda.  
+
+### Experiencia laboral
+
+> He trabajado como ayudante de un familiar, que se dedica a montar la red eléctrica en casas y edificios públicos, le ayudaba a meter los cables por toda la casa y montar los cuadros y cajetines eléctricos.
+
 ## Mi equipo de trabajo
 
 Uso un ordenador portátil para trabajar, concretamente es el modelo *Lenovo Z50-70 20354*, tiene ya unos años y no es el ordenador más rápido desde luego, pero para su uso en la universidad cumple. Sus especificaciones son las siguientes: 
