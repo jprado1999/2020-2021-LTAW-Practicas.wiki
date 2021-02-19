@@ -44,29 +44,29 @@ Anteriormente estudié bachillerato de ciencias de la tecnología en el IES LIBE
 
 Uso un ordenador portátil para trabajar, concretamente es el modelo *Lenovo Z50-70 20354*, tiene ya unos años y no es el ordenador más rápido desde luego, pero para su uso en la universidad cumple. Sus especificaciones son las siguientes: 
 
-· Marca: Lenovo
+* Marca: Lenovo
 
-· Modelo: Z50-70 20354
+* Modelo: Z50-70 20354
 
-· Procesador: Intel i5-4200U
+* Procesador: Intel i5-4200U
 
-· Velocidad de cada núcleo: 1.60 GHz
+* Velocidad de cada núcleo: 1.60 GHz
 
-· Memoria RAM: 8 GB
+* Memoria RAM: 8 GB
 
-· HDD: 500 GB
+* HDD: 500 GB
 
-· Tarjeta gráfica: Nvidia GeForce GT 820M (Permite jugar a Fallout 3 con todo al máximo xD)
+* Tarjeta gráfica: Nvidia GeForce GT 820M (Permite jugar a Fallout 3 con todo al máximo xD)
 
-· Tamaño de la pantalla: 15.6'
+* Tamaño de la pantalla: 15.6'
 
-· Número de puertos USB: 3
+* Número de puertos USB: 3
 
-· Puertos USB 3.0: Sí (1)
+* Puertos USB 3.0: Sí (1)
 
-· Otros puertos: DVD Lector SD VGA RJ45
+* Otros puertos: DVD Lector SD VGA RJ45
 
-· Conexiones: WiFi Bluetooth 
+* Conexiones: WiFi Bluetooth 
 
 ## Enlaces
 
