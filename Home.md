@@ -36,6 +36,14 @@ Anteriormente estudié bachillerato de ciencias de la tecnología en el IES LIBE
 
 > Entiendo de cine y se me dá bien solucionar problemas en ordenadores y componentes. Entiendo y estoy al día de la industria de los videojuegos y los servicios de streaming y video bajo demanda.  
 
+Os dejo una pequeña recopilación con las webs de streaming que más utilizo y sus principales características:
+
+| Páginas streaming       |  Netflix  | HBO | Filmin | Amazon prime video |
+|----------|-----------|--------|-------|----------|
+| Calidad     | HD/UHD | HD | HD | HD/UHD |
+| Precio      | 14 € / mes | 8 € / mes | 10 € / mes | 3 € / mes |
+| URL  | [Netflix](https://www.netflix.com/es/) | [HBO](https://es.hboespana.com/) | [Filmin](https://www.filmin.es/) | [Amazon Prime Video](https://www.primevideo.com/) | 
+
 ### Experiencia laboral
 
 > He trabajado como ayudante de un familiar, que se dedica a montar la red eléctrica en casas y edificios públicos, le ayudaba a meter los cables por toda la casa y montar los cuadros y cajetines eléctricos.
