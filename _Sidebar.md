@@ -4,7 +4,7 @@
 
 ## Documentación
 
-* Práctica 1
+* [Práctica 1](https://github.com/jprado1999/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-1)
 
 * Práctica 2
 
