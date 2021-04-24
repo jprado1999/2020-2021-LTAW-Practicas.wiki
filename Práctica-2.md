@@ -1,1 +1,33 @@
-# Documentación técnica
+# Práctica 2: Tienda online con interacción Cliente - Servidor
+
+Esta segunda práctica consiste en ampliar nuestra página web de forma que ahora acepte parámetros de formularios para realizar el Login y comprar productos. Además debe manejar cookies para guardar el estado de cada usuario y su carrito de compra. Por último también debe tener un sistema de búsqueda con autocompletado. Para ello he tenido que ampliar el código tanto el servidor web *back-end* como de la presentación al usuario *front-end*
+
+En esta práctica, aparte de las especificaciones mínimas he implementado un par de mejoras: la identificación del usuario mediante su nombre y una password y el control del stock.
+
+Para ejecutarla, basta con escribir en un terminal dentro de la carpeta P2 del directorio: 
+> node tienda.js 
+ 
+Posteriormente hay que entrar en el navegador web que se prefiera y poner la dirección:
+> 127.0.0.1:9000
+
+La práctica está optimizada en Mozilla Firefox versión escritorio, si se usa desde otro navegador o desde un dispositivo móvil puede que algunas fotos o letreros estén descuadrados.
+
+## Documentación técnica del Servidor web
+
+Voy a entrar directamente en detalle con las diferencias implementadas en esta práctica con respecto a la anterior:
+
+1. He creado dos archivos JSON, uno llamado "tienda.json" en el que están los datos de la tienda por defecto que se arrancan cuando inicias el servidor web y el archivo "resultado.json" que es el archivo donde se guardan todos los cambios que se van realizando en la tienda, como el control de stock y la información de los pedidos.
+
+2. Login y Usuarios: en la página principal de la tienda hay un hiperenlace que nos lleva a la página de Login, dentro aparece un formulario que debemos rellenar con un usuario y su contraseña. En esta versión de la tienda hay disponibles tres nombres de usuario y una contraseña que es la misma para los tres usuarios (todo ello definido en el fichero tienda.json). Cuando rellenas el formulario de Login, el servidor recorre el archivo json y verifica que el usuario introducido exista y su contraseña sea la correcta, en caso afirmativo se lanza una página de bienvenida y en caso contrario una página de error con información sobre como loguearse. Una vez logueado correctamente, se crea una cookie 'user' cuyo valor es el nombre de usuario que hemos elegido, esta cookie sirve para hacer que dicho nombre aparezca escrito en lugar del enlace Login y a su vez será el utilizado cuando se realicen pedidos.
+
+ ## Documentación técnica del Front-end
+
+ La web que recibe el cliente y se muestra por pantalla se llama El Baúl del Coleccionista y está formado por un fichero html estático. Esta web es una tienda de películas en formato físico y de alta calidad, teniendo productos en Blu-Ray, 4K-UHD y ediciones SteelBook de las mismas calidades.
+
+ En la página principal podemos encontrar tres secciones, cada una con su foto correspondiente y su tipo determinado de producto. También hay un símbolo que representa al carrito de la compra (*aún no accesible*) y un footer en el lado inferior derecho con datos sobre mí y mi página de Github. Para acceder a las distintas secciones de la web simplemente hay que hacer click en la foto que las representa o en el híperenlace de la sección. Cada una de estas secciones está compuesta por una página html distinta, con su correspondiente fichero css exclusivo que no se comparte entre ellas. Su organización es en estructura de malla (*grid* en css) y su encuadre puede variar dependiendo del navegador desde el que se visualice. 
+
+ Las tres secciones incluyen una cantidad variable de películas junto con un rótulo que indica su nombre y precio, nada de ello accesible en este momento. Dentro de cada sección y al lado del icono del carrito, habrá aparecido el icono de una flecha que nos devolverá a la página anterior. 
+
+ También existe una página de error con una foto graciosa que aparece cuando el cliente pide un recurso que no existe en el sistema. Para llegar a ella simplemente hay que borrar parte del recurso pedido, por ejemplo:
+
+ > 127.0.0.1:9000/tiend
