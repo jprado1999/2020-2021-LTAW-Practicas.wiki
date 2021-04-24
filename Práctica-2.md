@@ -20,7 +20,7 @@ Voy a entrar directamente en detalle con las diferencias implementadas en esta p
 
 2. Login y Usuarios: en la página principal de la tienda hay un hiperenlace que nos lleva a la página de Login, dentro aparece un formulario que debemos rellenar con un usuario y su contraseña. En esta versión de la tienda hay disponibles tres nombres de usuario y una contraseña que es la misma para los tres usuarios (todo ello definido en el fichero tienda.json). Cuando rellenas el formulario de Login, el servidor recorre el archivo json y verifica que el usuario introducido exista y su contraseña sea la correcta, en caso afirmativo se lanza una página de bienvenida y en caso contrario una página de error con información sobre como loguearse. Una vez logueado correctamente, se crea una cookie 'user' cuyo valor es el nombre de usuario que hemos elegido, esta cookie sirve para hacer que dicho nombre aparezca escrito en lugar del enlace Login y a su vez será el utilizado cuando se realicen pedidos.
 
-   2.5 Mejora de pedir una contraseña: esta mejora la he implementado escribiendo en el fichero json un apartado "contraseña" para cada 
+2.5 Mejora de pedir una contraseña: esta mejora la he implementado escribiendo en el fichero json un apartado "contraseña" para cada 
       usuario, que puede ser modificada a mano, pero he dejado la misma para los tres usuarios de forma que sea más fácil hacer pruebas. La 
       comprobación se hace con respecto a la contraseña de cada usuario en concreto. 
 
