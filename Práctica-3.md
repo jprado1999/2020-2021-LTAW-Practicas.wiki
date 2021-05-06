@@ -22,6 +22,10 @@ Una lista de comandos útiles para los usuarios son:
 * /list: Devolverá el número de usuarios conectados y sus nicks
 * /hello: El servidor nos devolverá el saludo
 * /date: Nos devolverá la fecha y hora actuales
+* /clear: Vacía el chat
+
+En el propio chat podremos ver un **display** donde irán apareciendo todos los mensajes de los usuarios, que se mostrarán indicando primero el **nick** del usuario que escribe el mensaje y tras ello el **propio mensaje**,de la siguiente forma: 
+> Pepe: Hola buenas tardes
 
 
  
