@@ -25,8 +25,18 @@ Una lista de comandos útiles para los usuarios son:
 * /clear: Vacía el chat
 
 En el propio chat podremos ver un **display** donde irán apareciendo todos los mensajes de los usuarios, que se mostrarán indicando primero el **nick** del usuario que escribe el mensaje y tras ello el **propio mensaje**,de la siguiente forma: 
+
 > Pepe: Hola buenas tardes
 
+Para salir del *Cyber-Chat* hay que cerrar la pestaña del navegador que estemos utilizando para ello.
 
+## Documentación técnica del Chat
+
+Para crear este chat he utilizado el módulo **express** de Javascript, un servidor como el utilizado en las prácticas anteriores y a todo ello le he añadido las funcionalidades de la biblioteca socket.io para la comunicación entre cliente y servidor mediante **WebSockets**.
+Por defecto, al acceder al recurso principal de mi página web se obtiene el fichero index.html, ubicado en la carpeta *public*. Tras pulsar el enlace de acceso al chat seremos dirigidos a la página *chat.html* cuyo fichero es el encargado de lanzar el cliente Javascript y proporcionarnos todas las funcionalidades que tenemos como clientes.
+
+Nada más entrar nos saltará un cuadro emergente, lanzado mediante la función *prompt* desde el cliente, pidiendo un nick que se almacenará en una variable para luego imprimirlo por pantalla junto a los mensajes que se vayan enviando. Hay dos intentos para introducir el nick en caso de que el primer intento sea cancelado. 
+
+En este momento se inicia la comunicación mediante **WebSockets** entre el cliente y el servidor, accediendo al evento 'connect'. Cuando accedemos a dicho evento, se añade un usuario más a la variable que almacena **el número de usuarios**, de esta manera ya tenemos disponible toda la información de nuestro cliente.
  
 
