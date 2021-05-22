@@ -49,4 +49,8 @@ Ahora voy a ir explicando paso a paso cómo he programado cada una de las especi
 
 Ahora desde el proceso de renderizado podremos usar **process.versions** que nos devuelve un array con versiones de diferentes programas, debemos filtrar este array y enviar a la interfaz las versiones pedidas. 
 
-**2.5 Mejora de mostrar más información del sistema:** 
+**2.5 Mejora de mostrar más información del sistema:** esto lo podemos realizar de manera muy sencilla desde el proceso de renderizado ya que le hemos dado permisos anteriormente. Utilizamos nuevamente el módulo **process** y sus propiedades para obtener la información requerida y mostrarla en la interfaz gráfica.
+
+**3 URL a la que se deben conectar los clientes para chatear:** para realizar este apartado necesitaremos el módulo externo **ip**. Una vez descargado e importado a nuestro sistema, lo único que debemos hacer es guardar lo que nos devuelva ip.address() en una variable (yo lo he hecho desde el proceso principal) y posteriormente formar la URL completa junto con el inico, el puerto y el recurso. Una vez teniendo la URL completa, la he mandado al proceso de renderizado utilizando primero el evento *ready-to-show* (para que se muestre una vez cargada la página) y posteriormente win.webContents.send(). En el lado del proceso de renderizado simplemente hay que definir una función que escuche el evento con el que la he mandado y posteriormente representarla en la interfaz.
+
+**3.5 Mejora de añadir un código QR que nos dirija a la página del chat:** partiendo de lo realizado anteriormente, he descargado e importado el módulo **qrcode**, que posteriormente utilizo de la siguiente manera (qrcode.toDataURL(url, function())) siendo ese parámetro url la que he recibido del proceso principal.
