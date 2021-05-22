@@ -29,3 +29,14 @@ De esta manera se habrán descargado las dependencias necesarias para que funcio
 Al lanzar este segundo comando, node leerá del fichero *package.json* el comando para lanzar nuestro programa y lo ejecutará. 
 
 Una vez ejecutado saltará en la pantalla una ventana de *Electron*, que en realidad es un navegador, con la que podremos monitorizar la aplicación y usar la **Url** o **código QR** que contiene para acceder a la página del chat como en la práctica 3.
+
+Al comenzar a chatear e iniciar sesiones con otros usuarios, veremos como se va modificando la información que muestra la interfaz gráfica de Electron.
+
+## Documentación técnica de la Aplicación
+
+Ahora voy a ir explicando paso a paso cómo he programado cada una de las especificaciones de mi aplicación:
+
+**1. Creación de la interfaz básica: ** partiendo del código de la práctica anterior, debemos añadir el módulo Electron (descargándolo y posteriormente importándolo con *require()*). En este momento ya tendremos las funciones y propiedades del paquete de Electron para usarlas dentro de nuestra aplicación. Es por eso que ahora crearemos una app de Electron que escuche el evento *ready* y lance una función de retrollamada cuando éste ocurra. En ese momento crearemos la interfaz gráfica de Electron mediante el comando **new electron.BrowserWindow** además de cargar el fichero HTML que contiene la frontpage de la aplicación.
+
+**2. Versiones de Node, Electron y Chrome en la interfaz gráfica de la aplicación:**  una vez creada la app de Electron, si queremos mostrar estas versiones por pantalla debemos hacer varias cosas: 
+**
