@@ -36,7 +36,17 @@ Al comenzar a chatear e iniciar sesiones con otros usuarios, veremos como se va 
 
 Ahora voy a ir explicando paso a paso cómo he programado cada una de las especificaciones de mi aplicación:
 
-**1. Creación de la interfaz básica: ** partiendo del código de la práctica anterior, debemos añadir el módulo Electron (descargándolo y posteriormente importándolo con *require()*). En este momento ya tendremos las funciones y propiedades del paquete de Electron para usarlas dentro de nuestra aplicación. Es por eso que ahora crearemos una app de Electron que escuche el evento *ready* y lance una función de retrollamada cuando éste ocurra. En ese momento crearemos la interfaz gráfica de Electron mediante el comando **new electron.BrowserWindow** además de cargar el fichero HTML que contiene la frontpage de la aplicación.
+**1. Creación de la interfaz básica:** partiendo del código de la práctica anterior, debemos añadir el módulo Electron (descargándolo y posteriormente importándolo con *require()*). En este momento ya tendremos las funciones y propiedades del paquete de Electron para usarlas dentro de nuestra aplicación. Es por eso que ahora crearemos una app de Electron que escuche el evento *ready* y lance una función de retrollamada cuando éste ocurra. En ese momento crearemos la interfaz gráfica de Electron mediante el comando **new electron.BrowserWindow** además de cargar el fichero HTML que contiene la frontpage de la aplicación.
 
 **2. Versiones de Node, Electron y Chrome en la interfaz gráfica de la aplicación:**  una vez creada la app de Electron, si queremos mostrar estas versiones por pantalla debemos hacer varias cosas: 
-**
+
+* En primer lugar como el proceso de renderizado necesita acceder al sistema para utilizar el módulo **process**, le tenemos que dar permisos desde el proceso principal. Para ello añadiremos las siguientes líneas en la creación de la ventana de Electron: 
+
+> webPreferences: {
+            nodeIntegration: true,
+            contextIsolation: false
+        }
+
+Ahora desde el proceso de renderizado podremos usar **process.versions** que nos devuelve un array con versiones de diferentes programas, debemos filtrar este array y enviar a la interfaz las versiones pedidas. 
+
+**2.5 Mejora de mostrar más información del sistema:** 
