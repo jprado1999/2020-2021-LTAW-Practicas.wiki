@@ -62,7 +62,4 @@ Ahora desde el proceso de renderizado podremos usar **process.versions** que nos
 **5. Botón de pruebas para enviar un mensaje a todos los usuarios conectados:** para realizar esta especificación debemos declarar un botón en nuestra página html y controlar lo que ocurre cuando sea pulsado. En ese momento directamente puedo imprimir un mensaje por el display, a la vez que envío la misma información mediante un evento al proceso principal mediante la función *electron.ipcRenderer.invoke()*. En el proceso de principal escucho ese evento y mediante io.send() envío el mensaje recibido a todos los clientes.
 
 **6. Mejora de empaquetar la aplicación:** para empaquetar la aplicación debemos descargar el electron-builder que realizará dicha operación. Debemos escribir la información adecuada en el fichero package.json y después lanzar el comando *npm run dist*. 
-
-![Imagen](Problema_LTAW.png)
-
-Como se puede ver en la captura, yo he tenido un problema al empaquetar dado que no tengo espacio disponible en el disco duro.
+Yo he tenido un problema al empaquetar dado que no tengo espacio disponible en el disco duro. Utilizo un sistema linux hecho en una partición del disco duro y su espacio asignado del mismo son 20 GB. Al ejecutar el comando *npm run dist* me he quedado sin espacio y github no me permite hacer commits desde el ordenador.
